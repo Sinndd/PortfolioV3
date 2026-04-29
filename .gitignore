@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+.DS_Store
+.env*.local
+*.log
+.vercel
+next-env.d.ts
+
+# Local incremental build cache
+tsconfig.tsbuildinfo
+
+# Claude Code workspace (local agent settings, not source)
+.claude/
